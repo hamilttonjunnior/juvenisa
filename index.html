@@ -187,7 +187,7 @@
         <input type="text" id="adv-name" placeholder="Ex: SC Braga" onchange="sync()">
 
         <label>Prova / Torneio</label>
-        <input type="text" id="game-name" value="Troféu / Prova Juvenis A" onchange="sync()">
+        <input type="text" id="game-name" value="Novo Troféu AVB/AVVC Juvenis A Fem" onchange="sync()">
         
         <label>Local / Pavilhão</label>
         <select id="pavilion-select" onchange="toggleOtherPavilion()"></select>
@@ -498,25 +498,24 @@
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
     import { getFirestore, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js";
 
-    // SUBSTITUIR OS CAMPOS DO FIREBASE PELOS DO PROJETO DELE
     const APP_CONFIG = {
         categoryLabel: "Juvenis A",
         categoryUpper: "JUVENIS A",
         clubName: "FC Académicos",
-        defaultGameName: "Troféu / Prova Juvenis A",
-        password: "volei2026",
+        defaultGameName: "Novo Troféu AVB/AVVC Juvenis A Fem",
+        password: "ricardo123",
         pavilions: ["ES ALCAIDES FARIA", "MUNICIPAL DE ADÃES", "AE GONÇALO NUNES"],
         defaultPavilion: "ES ALCAIDES FARIA",
         firestoreCollection: "gestao",
         firestoreDoc: "atual",
         firebaseConfig: {
-            apiKey: "COLE_AQUI",
-            authDomain: "COLE_AQUI",
-            projectId: "COLE_AQUI",
-            storageBucket: "COLE_AQUI",
-            messagingSenderId: "COLE_AQUI",
-            appId: "COLE_AQUI",
-            measurementId: "COLE_AQUI"
+            apiKey: "AIzaSyDduFtC_5qQkUEytBt3Jgw49e4m8jJZEdg",
+            authDomain: "jogojuvenisa.firebaseapp.com",
+            projectId: "jogojuvenisa",
+            storageBucket: "jogojuvenisa.firebasestorage.app",
+            messagingSenderId: "766414785870",
+            appId: "1:766414785870:web:ea8fdc9f3e0dd20b23221f",
+            measurementId: "G-SRHMFKJRPC"
         }
     };
 
@@ -559,9 +558,9 @@
         otherPavilion: "",
         roles: { 1: "PAS", 2: "PAS", 3: "ENT", 4: "ENT", 5: "ENT", 6: "ENT", 7: "OPO", 8: "CEN", 9: "CEN", 10: "CEN" },
         atletas: [
-            {n: 1, nome: "Atleta 1"}, {n: 2, nome: "Atleta 2"}, {n: 3, nome: "Atleta 3"},
-            {n: 4, nome: "Atleta 4"}, {n: 5, nome: "Atleta 5"}, {n: 6, nome: "Atleta 6"},
-            {n: 7, nome: "Atleta 7"}, {n: 8, nome: "Atleta 8"}, {n: 9, nome: "Atleta 9"}, {n: 10, nome: "Atleta 10"}
+            {n: 1, nome: "Zita Macedo"}, {n: 2, nome: "Maria Luisa Baptista"}, {n: 3, nome: "Carla Rodriguez"},
+            {n: 4, nome: "Barbara Fernandes"}, {n: 5, nome: "Beatriz Brito"}, {n: 6, nome: "Matilde Loureiro"},
+            {n: 7, nome: "Maria Luisa Soutelo"}, {n: 8, nome: "Nataliia Karpets"}, {n: 9, nome: "Carolina Braga"}, {n: 10, nome: "Clara Pires"}
         ],
         scoutData: {},
         advErrors: {},
